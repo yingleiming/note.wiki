@@ -7,15 +7,17 @@
 更多信息请查看IT技术专栏
 
 更多信息请查看网页制作
-`		<div>`
-			`<ul>`
-				`<li><img src="images/katoo_1.jpg"/></li>`
-				`<li><img src="images/katoo_2.jpg"/></li>`
-				`<li><img src="images/katoo_3.jpg"/></li>`
-			`</ul>`
-			`<ul>`
-				`<li><img src="images/katoo_3.jpg"/></li>`
-				`<li><img src="images/katoo_2.jpg"/></li>`
-				`<li><img src="images/katoo_1.jpg"/></li>`
-			`</ul>`
-		`</div>`
+***
+
+		<div>
+			<ul>
+				<li><img src="images/katoo_1.jpg"/></li>
+				<li><img src="images/katoo_2.jpg"/></li>
+				<li><img src="images/katoo_3.jpg"/></li>
+			</ul>
+			<ul>
+				<li><img src="images/katoo_3.jpg"/></li>
+				<li><img src="images/katoo_2.jpg"/></li>
+				<li><img src="images/katoo_1.jpg"/></li>
+			</ul>
+		</div>
